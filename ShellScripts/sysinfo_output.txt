@@ -1,0 +1,21 @@
+=====================================================
+Name: Keshav Pandat | Roll No: 2601730156
+Date: Fri Dec  4 21:54:14 IST 2026
+=====================================================
+
+--- CPU Information ---
+Model name: AMD Ryzen 7 7735U with Radeon Graphics         
+Logical Cores: 16
+
+--- Memory Usage ---
+Total Memory: 15.19 GB | Used Memory: 8.89 GB
+
+--- Top 3 Processes ---
+     UID     PID    PPID  TTY        STIME COMMAND
+      HP     685     674 pty1     21:54:14 ps -ef 
+      HP     674     386 pty1     21:54:13 /bin/bash ./ShellScripts/sysinfo.sh 
+      HP     386     385 pty1     21:08:21 /usr/bin/bash --login -i 
+
+=====================================================
+Report generated successfully.
+=====================================================
